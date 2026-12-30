@@ -1,0 +1,40 @@
+
+# Oracle SQL Practice - Git Ignore
+
+# Operating System
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# SQL Developer
+*.jws
+*.sxd
+
+# Environment and sensitive information
+.env
+.env.*
+*.key
+*.pem
+
+# Database export and backup files
+*.dmp
+*.dbf
+*.trc
+*.aud
+
+# Temporary folders
+temp/
+tmp/
