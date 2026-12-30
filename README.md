@@ -1,2 +1,2 @@
-# Oracle-SQL-learning-
-My Oracle-SQL learning and practice repository.
+# Oracle-SQL-learning
+Oracle SQL Learning and Practice.
